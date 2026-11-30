@@ -46,13 +46,13 @@
 
 - Youth Editorial Board Member Editor
 
-  *ELSP Blockchain*
+  *BCRA, ELSP Blockchain*
 
 - TPC Member
 
   *BCRA, IEEE ICC, IEEE CSCloud, KSEM*
 
-- Journal Reviewer（60+ reviews for 20+ publications）
+- Journal Reviewer（100+ reviews for 20+ publications）
 
   *BCRA, IEEE TC, IEEE TNET, IEEE TSC, IEEE TDSC, 计算机研究与发展*
 
